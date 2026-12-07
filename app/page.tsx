@@ -1,8 +1,11 @@
+import Header from "./components/Header";
+
 export default function Home() {
   return (
-    <main style={{ padding: "40px", fontSize: "24px" }}>
-      Привет! Мой сайт на Next.js работает!
-    </main>
+    <div>
+      <Header />
+      <h1>Hello from page</h1>
+    </div>
   );
 }
 
